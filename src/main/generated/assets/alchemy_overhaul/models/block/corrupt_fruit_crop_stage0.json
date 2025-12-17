@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "alchemy_overhaul:block/corrupt_fruit_crop_stage0"
+  }
+}

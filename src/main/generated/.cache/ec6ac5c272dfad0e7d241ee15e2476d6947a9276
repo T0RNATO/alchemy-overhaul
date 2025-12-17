@@ -1,0 +1,3 @@
+// 1.21.1	2025-06-16T21:22:34.0847193	Alchemy Overhaul/Tags for minecraft:block
+c0fc6d13991cbd2c64cca4249c7786c6a6720d16 data\minecraft\tags\block\mineable\pickaxe.json
+8282b1a30db4ca14e385131b4749174733b24a10 data\minecraft\tags\block\needs_diamond_tool.json

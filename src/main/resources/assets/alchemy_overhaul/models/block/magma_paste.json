@@ -1,0 +1,7 @@
+{
+  "parent": "alchemy_overhaul:block/slime_paste",
+  "textures": {
+    "1": "alchemy_overhaul:block/magma_paste",
+    "particle": "alchemy_overhaul:block/magma_paste"
+  }
+}

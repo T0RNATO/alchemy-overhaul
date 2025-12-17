@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " C ",
+        "NRN"
+    ],
+    "key": {
+        "C": {
+            "item": "minecraft:cauldron"
+        },
+        "R": {
+            "item": "minecraft:blaze_rod"
+        },
+        "N": {
+            "item": "minecraft:nether_wart"
+        }
+    },
+    "result": {
+        "id": "alchemy_overhaul:alchemy_pot"
+    }
+}

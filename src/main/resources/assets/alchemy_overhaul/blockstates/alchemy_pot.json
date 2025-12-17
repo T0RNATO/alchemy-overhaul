@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "on_campfire=false": {
+      "model": "alchemy_overhaul:block/alchemy_pot"
+    },
+    "on_campfire=true": {
+      "model": "alchemy_overhaul:block/alchemy_pot_with_stand"
+    }
+  }
+}

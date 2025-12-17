@@ -1,0 +1,5 @@
+// 1.21.1	2025-06-16T21:22:34.0867175	Alchemy Overhaul/Tags for minecraft:item
+0f361d0291d96cdeedbc13171c22a9b4e0148d57 data\alchemy_overhaul\tags\item\easy.json
+0fa583737b240a24dd2fdb11b840f6f7a43a23d3 data\alchemy_overhaul\tags\item\all_ingredients.json
+c0ab30bf4044cfa26403c6e9102c5a5be62db8f3 data\alchemy_overhaul\tags\item\hard.json
+c7c5003a6ed706d24b2b23b4f7b4d7c6eaaaa835 data\alchemy_overhaul\tags\item\medium.json

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "tornato.alchemy_overhaul.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CactusFlowerGrowthMixin",
+    "InsomniaMixin",
+    "SlimePasteBounceMixin",
+    "SlimePasteGrowthMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

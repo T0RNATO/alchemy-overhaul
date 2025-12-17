@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "R",
+        "C"
+    ],
+    "key": {
+        "C": {
+            "item": "minecraft:stick"
+        },
+        "R": {
+            "tag":  "minecraft:planks"
+        }
+    },
+    "result": {
+        "id": "alchemy_overhaul:spoon"
+    }
+}

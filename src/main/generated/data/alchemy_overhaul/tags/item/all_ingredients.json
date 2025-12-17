@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#alchemy_overhaul:easy",
+    "#alchemy_overhaul:medium",
+    "#alchemy_overhaul:hard",
+    "minecraft:redstone",
+    "minecraft:glowstone_dust"
+  ]
+}

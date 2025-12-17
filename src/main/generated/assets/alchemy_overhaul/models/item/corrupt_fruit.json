@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "alchemy_overhaul:item/corrupt_fruit"
+  }
+}

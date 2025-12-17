@@ -1,0 +1,16 @@
+{
+  "block.alchemy_overhaul.alchemy_pot": "Alchemy Pot",
+  "block.alchemy_overhaul.slime_paste": "Slime Paste",
+  "block.alchemy_overhaul.magma_paste": "Magma Paste",
+  "block.alchemy_overhaul.cactus_flower": "Cactus Flower",
+  "block.alchemy_overhaul.crying_farmland": "Crying Farmland",
+  "item.alchemy_overhaul.corrupt_fruit": "Corrupt Fruit",
+  "item.alchemy_overhaul.spoon": "Spoon",
+  "effect.alchemy_overhaul.insomnia": "Insomnia",
+  "tag.item.alchemy_overhaul.easy": "Easy Alchemy Ingredients",
+  "tag.item.alchemy_overhaul.medium": "Medium Alchemy Ingredients",
+  "tag.item.alchemy_overhaul.hard": "Hard Alchemy Ingredients",
+  "tag.item.alchemy_overhaul.all_ingredients": "All Alchemy Ingredients",
+  "item.alchemy_overhaul.splash_bottle": "Splash Bottle",
+  "item.alchemy_overhaul.lingering_bottle": "Lingering Bottle"
+}
